@@ -19,6 +19,16 @@
 .swap-ghost{position:fixed;z-index:30;pointer-events:none;background:#216956;color:white;padding:10px 14px;border-radius:8px;font-size:12px;box-shadow:0 5px 24px #163a3933;max-width:180px;overflow-wrap:anywhere}
 .swap-badge{display:flex;flex-direction:column;gap:2px;color:#76529b;background:#f6f0fc;border-radius:4px;padding:4px 5px;font-size:9px;line-height:1.5;overflow-wrap:anywhere}
 .swapped .assignment.manual{border-left-color:#996bc2}
+.participation-date{font-size:9px;color:#718b76;white-space:nowrap}
+.team-row.team-row-dated{align-items:flex-start;gap:7px;padding:11px 0;border-bottom:1px solid var(--border)}
+.team-row-dated .team-number{padding-top:10px}
+.team-person{flex:1;min-width:0}
+.team-person>input{width:100%;box-sizing:border-box}
+.team-start-label{display:flex;align-items:center;gap:5px;margin-top:8px;font-size:10px;color:var(--muted);white-space:nowrap}
+.team-start-label span{font-size:9px}
+.team-start-label input{width:145px;max-width:100%;margin-left:auto;box-sizing:border-box}
+.team-controls{display:flex;gap:4px}
+@media(max-width:400px){.team-row-dated{flex-wrap:wrap}.team-row-dated .team-person{flex-basis:calc(100% - 30px)}.team-row-dated .team-controls{margin-left:auto}.team-start-label{flex-wrap:wrap}}
 @media(max-width:1150px){.calendar-tools{flex-direction:column;align-items:flex-end;gap:9px}}
 @media(max-width:560px){.calendar-tools{gap:7px}.calendar-tools .btn{min-height:36px;font-size:10px;padding:7px 9px}.swap-badge{font-size:8px;line-height:1.5;padding:3px 2px;gap:1px}.swap-badge span{word-break:keep-all;overflow-wrap:anywhere}#swapInstructions{font-size:11px;padding:10px 12px}}
 @media print{.calendar-tools,#swapInstructions,.swap-badge,.swap-ghost,.swapped .mini-kind{display:none!important}.swapped .assignment.manual{border-left:0}.day.sun,.day.sat,.day.holiday,.weekday:first-child,.weekday:nth-child(7){print-color-adjust:exact;-webkit-print-color-adjust:exact}}
